@@ -1,0 +1,11 @@
+{
+  "test_image.jpg": {
+    "type": "image",
+    "decision": "UNKNOWN",
+    "confidence": 0.0,
+    "fake_probability": 0.0,
+    "faces_detected": 0,
+    "error": "No faces detected in image",
+    "timestamp": "2025-08-01T16:44:24.078541"
+  }
+}

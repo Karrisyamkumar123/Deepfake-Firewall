@@ -1,0 +1,13 @@
+{
+  "decision": "PASSED",
+  "confidence": 0.6121940016746521,
+  "fake_probability": 0.3878059983253479,
+  "faces_detected": 1,
+  "face_analysis": [
+    0.3878059983253479
+  ],
+  "timestamp": "2025-08-01T18:19:08.356559",
+  "filename": "20250801_181906_face_pic.jpg",
+  "file_type": "image",
+  "upload_time": "2025-08-01T18:19:08.356594"
+}

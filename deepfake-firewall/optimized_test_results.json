@@ -1,0 +1,21 @@
+{
+  "test_image.jpg": {
+    "type": "image",
+    "decision": "UNKNOWN",
+    "confidence": 0.0,
+    "fake_probability": 0.0,
+    "faces_detected": 0,
+    "error": "No faces detected in image",
+    "timestamp": "2025-08-01T18:49:57.433725",
+    "processing_time": 0.2595210075378418
+  },
+  "test_video.mp4": {
+    "type": "video",
+    "decision": "UNKNOWN",
+    "confidence": 0.0,
+    "fake_probability": 0.0,
+    "faces_detected": 0,
+    "error": "No faces detected in video",
+    "processing_time": 1.3416898250579834
+  }
+}

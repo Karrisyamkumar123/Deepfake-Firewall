@@ -1,0 +1,16 @@
+{
+  "decision": "PASSED",
+  "confidence": 0.5264570116996765,
+  "fake_probability": 0.4735429883003235,
+  "faces_detected": 2,
+  "frame_analysis": [
+    0.49555492401123047,
+    0.4515310823917389
+  ],
+  "timestamp": "2025-08-01T18:51:39.298157",
+  "processing_time": 2.085184335708618,
+  "filename": "20250801_185136_Glimpse_of_Bappa.mp4",
+  "file_type": "video",
+  "upload_time": "2025-08-01T18:51:39.298177",
+  "total_time": 2.6833336353302
+}

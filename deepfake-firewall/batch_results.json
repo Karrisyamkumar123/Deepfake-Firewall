@@ -1,0 +1,9 @@
+{
+  "test_video.mp4": {
+    "decision": "UNKNOWN",
+    "confidence": 0.0,
+    "fake_probability": 0.0,
+    "faces_detected": 0,
+    "error": "No faces detected in video"
+  }
+}
