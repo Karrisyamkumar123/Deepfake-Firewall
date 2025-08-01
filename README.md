@@ -1,4 +1,4 @@
-# 🔒 Deepfake Firewall - Your AI Guardian Against Digital Deception
+# 🔒 TruthGuard - Your AI Guardian Against Digital Deception
 
 > **"In a world where seeing is no longer believing, we help you see the truth."**
 
